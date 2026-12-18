@@ -1,0 +1,23 @@
+# Local environments
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+.aws/
+.private/
+credentials
+*.key
+*.pem
+# Deployment configuration, models and traces
+runtime/selected-corpus.json
+runtime/ingestion*.json
+runtime/model.onnx
+runtime/tokenizer.json
+*.log
+*.jsonl
+*.zip
+build/
+dist/
+outputs/
